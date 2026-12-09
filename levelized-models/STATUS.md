@@ -1,6 +1,6 @@
 # Levelized Models, Product 1: PV Project Finance Model
 
-Status on 2026-12-09: v0.1 built and arithmetic-verified. NOT ready to sell.
+Status on 2026-12-09: v0.1 built; arithmetic verified; financial engine validated against NREL SAM (tax excluded). NOT ready to sell. The v1.0 target and its evidence gates are in PROJECT_MAP.md; the validation log is in validation/VALIDATION.md.
 
 ## Files
 - `build_pv_model.py`: generates the Excel workbook (all results are live formulas).
@@ -20,7 +20,7 @@ Status on 2026-12-09: v0.1 built and arithmetic-verified. NOT ready to sell.
 - Checked: base case, P90 case, DSCR-binding case. Debt repays to zero. No error cells.
 
 ## Before it can be sold (blockers)
-1. Validate against NREL SAM on 2 or 3 cases. Differences in method (annual periods, simplified tax) must be explained in the docs. Not done yet.
+1. SAM validation: done for the financial engine (3 cases, tax off). Taxed comparison still open (PySAM 8.0 ignores depreciation allocation); to be done in desktop SAM.
 2. Replace the illustrative defaults with sourced values (IRENA, NREL ATB, etc.) and cite each one.
 3. Write the PDF documentation: every formula explained, assumptions, limitations.
 4. Test in real Excel and Google Sheets (only LibreOffice tested so far). The file has no cached values until opened and recalculated.

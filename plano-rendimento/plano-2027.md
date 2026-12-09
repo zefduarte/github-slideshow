@@ -23,6 +23,8 @@ Regras fixas:
 
 ### Produto 1: Renewable Project Finance Model (PV e eólica onshore)
 
+O mapa técnico atualizado (versão 1.0, mais profunda, com dados brutos e critérios de validação externos) está em `levelized-models/PROJECT_MAP.md` e substitui a descrição abaixo onde houver diferenças.
+
 Ficheiro Excel (compatível com Google Sheets) mais um PDF de documentação.
 
 Conteúdo:
