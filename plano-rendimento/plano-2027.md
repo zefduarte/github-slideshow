@@ -50,7 +50,7 @@ Aviso obrigatório no ficheiro e na loja: modelo para fins educativos e de anál
 - Pacote com tudo, com desconto.
 
 ### Marca e loja
-- Nome em inglês, sem o teu nome. Opções: Levelized Models, LCOE Workshop, Open Energy Models. Antes de escolher, confirmar que o nome está livre (pesquisa simples na web e no registo de marcas da UE, EUIPO).
+- Nome em inglês, sem o teu nome. Escolhida: Levelized Models. Antes de escolher, confirmar que o nome está livre (pesquisa simples na web e no registo de marcas da UE, EUIPO).
 - Email novo e gratuito só para a marca.
 - Loja numa plataforma que funciona como merchant of record, ou seja, trata do IVA de cada país e dos pagamentos: Lemon Squeezy ou Gumroad. Cobram uma percentagem por venda e não há custo fixo. Confirmar as taxas atuais quando abrires conta.
 - Site simples no Cloudflare Pages (endereço gratuito .pages.dev até haver vendas) com:
